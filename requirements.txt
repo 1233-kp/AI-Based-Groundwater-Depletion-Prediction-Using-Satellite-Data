@@ -1,0 +1,12 @@
+earthaccess
+xarray
+netCDF4
+rasterio
+geopandas
+pandas
+numpy
+matplotlib
+python-dotenv
+torch
+scikit-learn
+jupyter

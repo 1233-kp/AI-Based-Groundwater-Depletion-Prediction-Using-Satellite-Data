@@ -1,0 +1,23 @@
+# Environments
+venv/
+.env
+
+# Data (too large / shouldn't live on GitHub)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Model outputs
+outputs/*.pt
+outputs/*.pth
+outputs/*.h5
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
